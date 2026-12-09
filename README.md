@@ -2,7 +2,7 @@
 
 **Pregnancy risk tracking with an explainable neural network.** Patients log six vital signs from a Flutter app. A FastAPI service rates the risk as low, mid or high, explains each result with SHAP, adds rule-based clinical alerts, and keeps a history in PostgreSQL that can be charted or exported as a PDF for the next check-up.
 
-![CI](https://github.com/OWNER/maternal-health-risk/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/tabarak402/maternal-health-risk/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![Flutter](https://img.shields.io/badge/flutter-3.50-02569B)
 ![License](https://img.shields.io/badge/license-MIT-green)
