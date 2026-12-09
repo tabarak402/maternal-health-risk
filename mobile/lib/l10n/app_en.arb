@@ -1,0 +1,131 @@
+{
+  "@@locale": "en",
+  "appTitle": "Pregnancy Risk",
+  "login": "Sign in",
+  "register": "Create account",
+  "noAccount": "No account yet? Create one",
+  "haveAccount": "Already have an account? Sign in",
+  "email": "Email",
+  "password": "Password",
+  "fullName": "Full name",
+  "birthDate": "Date of birth",
+  "pregnancyStart": "First day of last period",
+  "optional": "optional",
+  "pickDate": "Pick a date",
+  "required": "Required",
+  "invalidEmail": "Enter a valid email",
+  "passwordTooShort": "At least 8 characters",
+  "welcomeTagline": "Track your vital signs and understand your pregnancy risk.",
+  "tabHome": "Home",
+  "tabHistory": "History",
+  "tabTrends": "Trends",
+  "tabProfile": "Profile",
+  "hello": "Hello, {name}",
+  "@hello": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "pregnancyWeek": "Week {week} of pregnancy",
+  "@pregnancyWeek": {
+    "placeholders": {
+      "week": {}
+    }
+  },
+  "noPregnancyDate": "Add your pregnancy date in Profile to see your week",
+  "latestAssessment": "Latest assessment",
+  "noMeasurements": "No measurements yet",
+  "noMeasurementsHint": "Add your first measurement to get a risk assessment.",
+  "newMeasurement": "New measurement",
+  "last30Days": "Last 30 days",
+  "measurementsCount": "{count} measurements",
+  "@measurementsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "systolic": "Systolic BP",
+  "diastolic": "Diastolic BP",
+  "bloodSugar": "Blood sugar",
+  "bodyTemp": "Body temperature",
+  "heartRate": "Heart rate",
+  "age": "Age",
+  "bpmUnit": "bpm",
+  "rangeError": "Must be between {min} and {max}",
+  "@rangeError": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "diastolicLower": "Must be lower than systolic",
+  "assess": "Assess risk",
+  "result": "Result",
+  "riskLow": "Low risk",
+  "riskMid": "Medium risk",
+  "riskHigh": "High risk",
+  "probabilities": "Model confidence",
+  "whyTitle": "Why this result?",
+  "whySubtitle": "How much each value pushed the prediction towards \"{risk}\" (SHAP).",
+  "@whySubtitle": {
+    "placeholders": {
+      "risk": {}
+    }
+  },
+  "raises": "raises",
+  "lowers": "lowers",
+  "alerts": "Alerts",
+  "alert_hypertension": "Blood pressure is 140/90 mmHg or higher. Contact your doctor.",
+  "alert_severe_hypertension": "Blood pressure is 160/110 mmHg or higher. Seek medical care today.",
+  "alert_fever": "Fever (38 °C or higher).",
+  "alert_tachycardia": "Heart rate is above 120 bpm.",
+  "alert_bradycardia": "Heart rate is below 50 bpm.",
+  "alert_high_blood_sugar": "Blood sugar is 11.1 mmol/L (200 mg/dL) or higher.",
+  "alert_high_risk": "The model rates this measurement as high risk.",
+  "alert_repeated_high_risk": "High risk in two measurements in a row. Please contact your doctor.",
+  "disclaimer": "For information only. This is not a diagnosis; always consult your doctor or midwife.",
+  "modelInfo": "Model: {name} v{version}",
+  "@modelInfo": {
+    "placeholders": {
+      "name": {},
+      "version": {}
+    }
+  },
+  "deleteTitle": "Delete measurement?",
+  "delete": "Delete",
+  "cancel": "Cancel",
+  "deleted": "Measurement deleted",
+  "bpChartTitle": "Blood pressure",
+  "riskChartTitle": "Probability of high risk",
+  "notEnoughData": "Add at least two measurements to see trends.",
+  "days": "{days} days",
+  "@days": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "report": "PDF report (last 30 days)",
+  "reportHint": "Take it to your next check-up",
+  "importData": "Import from CSV / Excel",
+  "importHint": "Columns: systolic_bp, diastolic_bp, blood_sugar, body_temp, heart_rate",
+  "importDone": "{count} measurements imported",
+  "@importDone": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "importErrors": "{count} rows skipped",
+  "@importErrors": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "language": "Language",
+  "logout": "Sign out",
+  "editPregnancy": "Update pregnancy date",
+  "saved": "Saved",
+  "retry": "Try again",
+  "error": "Something went wrong",
+  "about": "About the model",
+  "aboutText": "An artificial neural network trained on 451 unique records of the UCI Maternal Health Risk dataset. It is compared against logistic regression, random forest and XGBoost. Expect around 66% accuracy: use it as a tracking aid, not a diagnosis."
+}
