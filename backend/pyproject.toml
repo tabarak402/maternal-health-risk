@@ -1,0 +1,13 @@
+[project]
+name = "mhr-backend"
+version = "1.0.0"
+description = "FastAPI backend for the Maternal Health Risk app"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]
+
+[tool.coverage.run]
+source = ["app"]
+omit = ["app/scripts/*"]
