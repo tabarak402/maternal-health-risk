@@ -1,0 +1,11 @@
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/*.db
+**/.env
+mobile/
+ml/data/
+ml/reports/
+ml/mlruns/
+docs/
+.git/
