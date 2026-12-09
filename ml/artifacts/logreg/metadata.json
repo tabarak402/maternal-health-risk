@@ -1,0 +1,111 @@
+{
+  "name": "logreg",
+  "display_name": "Logistic Regression",
+  "kind": "sklearn",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T11:08:28+00:00",
+  "features": [
+    "Age",
+    "SystolicBP",
+    "DiastolicBP",
+    "BS",
+    "BodyTemp",
+    "HeartRate"
+  ],
+  "labels": [
+    "low risk",
+    "mid risk",
+    "high risk"
+  ],
+  "feature_units": {
+    "Age": "years",
+    "SystolicBP": "mmHg",
+    "DiastolicBP": "mmHg",
+    "BS": "mmol/L",
+    "BodyTemp": "degF",
+    "HeartRate": "bpm"
+  },
+  "valid_ranges": {
+    "Age": [
+      10,
+      70
+    ],
+    "SystolicBP": [
+      70,
+      200
+    ],
+    "DiastolicBP": [
+      40,
+      130
+    ],
+    "BS": [
+      3.0,
+      25.0
+    ],
+    "BodyTemp": [
+      95.0,
+      106.0
+    ],
+    "HeartRate": [
+      40,
+      180
+    ]
+  },
+  "cv_metrics": {
+    "accuracy": {
+      "mean": 0.5833333333333334,
+      "std": 0.03167153958608716
+    },
+    "f1_macro": {
+      "mean": 0.5354239740883575,
+      "std": 0.029192493909190837
+    },
+    "recall_high": {
+      "mean": 0.6516339869281045,
+      "std": 0.0216378370682965
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.6043956043956044,
+    "f1_macro": 0.5749789989140902,
+    "recall_high": 0.6086956521739131,
+    "roc_auc_ovr": 0.7925600613356659,
+    "per_class": {
+      "low": {
+        "precision": 0.8,
+        "recall": 0.6808510638297872,
+        "f1": 0.735632183908046,
+        "support": 47
+      },
+      "mid": {
+        "precision": 0.3,
+        "recall": 0.42857142857142855,
+        "f1": 0.35294117647058826,
+        "support": 21
+      },
+      "high": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6086956521739131,
+        "f1": 0.6363636363636364,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        32,
+        12,
+        3
+      ],
+      [
+        8,
+        9,
+        4
+      ],
+      [
+        0,
+        9,
+        14
+      ]
+    ]
+  }
+}

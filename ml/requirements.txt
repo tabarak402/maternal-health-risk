@@ -1,0 +1,11 @@
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+tensorflow-cpu==2.22.0 ; sys_platform == "linux"
+tensorflow==2.22.0 ; sys_platform != "linux"
+joblib==1.6.0
+shap==0.54.1
+matplotlib==3.11.2
+seaborn==0.13.2
+pytest==9.2.0

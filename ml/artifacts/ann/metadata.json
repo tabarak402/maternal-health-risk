@@ -1,0 +1,111 @@
+{
+  "name": "ann",
+  "display_name": "ANN (Keras)",
+  "kind": "keras",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T11:08:28+00:00",
+  "features": [
+    "Age",
+    "SystolicBP",
+    "DiastolicBP",
+    "BS",
+    "BodyTemp",
+    "HeartRate"
+  ],
+  "labels": [
+    "low risk",
+    "mid risk",
+    "high risk"
+  ],
+  "feature_units": {
+    "Age": "years",
+    "SystolicBP": "mmHg",
+    "DiastolicBP": "mmHg",
+    "BS": "mmol/L",
+    "BodyTemp": "degF",
+    "HeartRate": "bpm"
+  },
+  "valid_ranges": {
+    "Age": [
+      10,
+      70
+    ],
+    "SystolicBP": [
+      70,
+      200
+    ],
+    "DiastolicBP": [
+      40,
+      130
+    ],
+    "BS": [
+      3.0,
+      25.0
+    ],
+    "BodyTemp": [
+      95.0,
+      106.0
+    ],
+    "HeartRate": [
+      40,
+      180
+    ]
+  },
+  "cv_metrics": {
+    "accuracy": {
+      "mean": 0.675,
+      "std": 0.020786985482077462
+    },
+    "f1_macro": {
+      "mean": 0.5984719072659679,
+      "std": 0.024441470348523564
+    },
+    "recall_high": {
+      "mean": 0.7418300653594772,
+      "std": 0.0743778214166081
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.6593406593406593,
+    "f1_macro": 0.6174694691249131,
+    "recall_high": 0.782608695652174,
+    "roc_auc_ovr": 0.793454874451112,
+    "per_class": {
+      "low": {
+        "precision": 0.7777777777777778,
+        "recall": 0.7446808510638298,
+        "f1": 0.7608695652173914,
+        "support": 47
+      },
+      "mid": {
+        "precision": 0.3181818181818182,
+        "recall": 0.3333333333333333,
+        "f1": 0.32558139534883723,
+        "support": 21
+      },
+      "high": {
+        "precision": 0.75,
+        "recall": 0.782608695652174,
+        "f1": 0.7659574468085106,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        35,
+        11,
+        1
+      ],
+      [
+        9,
+        7,
+        5
+      ],
+      [
+        1,
+        4,
+        18
+      ]
+    ]
+  }
+}

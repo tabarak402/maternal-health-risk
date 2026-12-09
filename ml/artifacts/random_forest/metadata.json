@@ -1,0 +1,111 @@
+{
+  "name": "random_forest",
+  "display_name": "Random Forest",
+  "kind": "sklearn",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T11:08:30+00:00",
+  "features": [
+    "Age",
+    "SystolicBP",
+    "DiastolicBP",
+    "BS",
+    "BodyTemp",
+    "HeartRate"
+  ],
+  "labels": [
+    "low risk",
+    "mid risk",
+    "high risk"
+  ],
+  "feature_units": {
+    "Age": "years",
+    "SystolicBP": "mmHg",
+    "DiastolicBP": "mmHg",
+    "BS": "mmol/L",
+    "BodyTemp": "degF",
+    "HeartRate": "bpm"
+  },
+  "valid_ranges": {
+    "Age": [
+      10,
+      70
+    ],
+    "SystolicBP": [
+      70,
+      200
+    ],
+    "DiastolicBP": [
+      40,
+      130
+    ],
+    "BS": [
+      3.0,
+      25.0
+    ],
+    "BodyTemp": [
+      95.0,
+      106.0
+    ],
+    "HeartRate": [
+      40,
+      180
+    ]
+  },
+  "cv_metrics": {
+    "accuracy": {
+      "mean": 0.65,
+      "std": 0.03215510250775062
+    },
+    "f1_macro": {
+      "mean": 0.6131153138848684,
+      "std": 0.049534549870267605
+    },
+    "recall_high": {
+      "mean": 0.7640522875816993,
+      "std": 0.07349381854572862
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.7142857142857143,
+    "f1_macro": 0.6235690235690236,
+    "recall_high": 0.8695652173913043,
+    "roc_auc_ovr": 0.7881197989806189,
+    "per_class": {
+      "low": {
+        "precision": 0.7884615384615384,
+        "recall": 0.8723404255319149,
+        "f1": 0.8282828282828283,
+        "support": 47
+      },
+      "mid": {
+        "precision": 0.3333333333333333,
+        "recall": 0.19047619047619047,
+        "f1": 0.24242424242424243,
+        "support": 21
+      },
+      "high": {
+        "precision": 0.7407407407407407,
+        "recall": 0.8695652173913043,
+        "f1": 0.8,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        41,
+        5,
+        1
+      ],
+      [
+        11,
+        4,
+        6
+      ],
+      [
+        0,
+        3,
+        20
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+model,key,cv_accuracy,cv_f1_macro,cv_recall_high,cv_accuracy_std,cv_f1_macro_std,cv_recall_high_std,test_accuracy,test_f1_macro,test_recall_high,test_roc_auc_ovr
+ANN (Keras),ann,0.675,0.598,0.742,0.021,0.024,0.074,0.659,0.617,0.783,0.793
+Logistic Regression,logreg,0.583,0.535,0.652,0.032,0.029,0.022,0.604,0.575,0.609,0.793
+Random Forest,random_forest,0.65,0.613,0.764,0.032,0.05,0.073,0.714,0.624,0.87,0.788
+XGBoost,xgboost,0.692,0.627,0.742,0.042,0.053,0.128,0.659,0.56,0.696,0.789
