@@ -175,3 +175,7 @@ Bu proje, hamilelikte altı ölçümden (yaş, büyük ve küçük tansiyon, kan
 ## License
 
 [MIT](LICENSE)
+
+## Author
+
+**tabarak402**: [github.com/tabarak402](https://github.com/tabarak402)
